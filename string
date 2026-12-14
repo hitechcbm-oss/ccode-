@@ -1,18 +1,8 @@
 #include<stdio.h>
 int main()
 {
-    char str[]="sb";
-    printf("%s",str);
-    123;
+    int *p=malloc(10*sizeof(int));
+    printf("%d\n",*p);
+    free(p);
     return 0;
 }
-ammu; miss you;
-<<<<<<< HEAD
-ammu
-=======
-ammu  
-
-its chaanging stash;
-
-after stash;
->>>>>>> bug
