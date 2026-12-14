@@ -2,7 +2,12 @@
 int main()
 {
     int *p=malloc(10*sizeof(int));
-    printf("%d\n",*p);
+    for(int i=0;i<10;i++)
+    {
+        printf("%d",p[i]);
+    
+    }
+    
     free(p);
     return 0;
 }
